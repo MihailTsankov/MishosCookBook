@@ -450,9 +450,14 @@
     "firstImageSrc": "/images/marzeliva_banica_1.jpg"
   },
   {
-    "id": "sandvichi",
-    "title": "Сандвичи",
+    "id": "sandvich-s-kyufteta",
+    "title": "Сандвич с кюфтета",
     "firstImageSrc": "/images/sandwich_meatballsub_1.jpg"
+  },
+  {
+    "id": "sandvich-s-bekon-mocarela-i-pesto",
+    "title": "Сандвич с бекон, моцарела и песто",
+    "firstImageSrc": "/images/sandwich_bacon_mozzarella.jpg"
   },
   {
     "id": "sloppy-joes",
@@ -522,7 +527,7 @@
   {
     "id": "pitki-s-testo-za-pizza",
     "title": "Питки с тесто за пица",
-    "firstImageSrc": "/images/pizza-pitki.jpg"
+    "firstImageSrc": "/images/pizza-pitki_1.jpg"
   },
   {
     "id": "domashna-pitsa",
@@ -582,7 +587,7 @@
   {
     "id": "pileshka-supa-sas-zastroyka",
     "title": "Пилешка супа със застройка",
-    "firstImageSrc": "/images/supa_pile_1.jpg"
+    "firstImageSrc": "/images/supa_pile_2.jpg"
   },
   {
     "id": "zelenchukova-krem-supa",
